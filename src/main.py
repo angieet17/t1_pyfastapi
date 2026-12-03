@@ -23,7 +23,7 @@ async def root():
 
 def create_trainee_api(trainee: TraineeModel):
     #validar si ya existe el documento
-    return create_trainee
+    return create_trainee(trainee)
 
 #OBTENER LA LISTA DE APRENDICES
 @app.get(
